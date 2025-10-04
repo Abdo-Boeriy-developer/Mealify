@@ -1,0 +1,48 @@
+/* Home */
+
+@keyframes image {
+    0% {
+
+        left: 1px;
+    }
+
+    20% {
+
+        right: 5px;
+    }
+
+    30% {
+        top: 5px;
+    }
+
+    40% {
+        bottom: 0px;
+    }
+
+    50% {
+
+        left: 7px;
+    }
+
+    60% {
+
+        right: 1px;
+    }
+
+    70% {
+        top: 5px;
+    }
+
+    80% {
+        bottom: 0px;
+    }
+
+    90% {
+        left: 6px;
+    }
+
+    100% {
+        right: 0px;
+    }
+}
+    

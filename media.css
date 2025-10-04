@@ -1,0 +1,195 @@
+/* container */
+
+/* SM */
+@media(max-width:750px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* NavBar */
+
+/* MD & XL & XXL */
+@media(max-width:1000px) {
+    .navBar .container .links {
+        display: none;
+    }
+
+    .navBar .container .d-none {
+        display: block;
+    }
+}
+
+
+/*About  */
+
+/* MD & XL & XXL */
+@media(max-width:1000px) {
+    .about .container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    /* grouping */
+    .about .container .about_text,
+    .about .container .about_image {
+        width: 100%;
+    }
+
+    .about .container .about_text h2 {
+        font-size: 55px;
+        margin-top: 10px;
+    }
+
+    .about .container .about_text .book {
+        justify-content: center;
+    }
+}
+
+/* SM */
+@media(max-width:750px) {
+    .about .container .about_image {
+        padding-top: 20px;
+    }
+
+    .about .container .about_text h2 {
+        font-size: 40px;
+        padding-top: 20px;
+        line-height: 75px;
+    }
+
+    .about .container .about_text .book {
+        padding-top: 30px;
+        display: flex;
+        gap: 30px;
+    }
+
+}
+
+/* CHEFS */
+
+/* MD & XL & XXL */
+@media(max-width:1000px) {
+    .chefs .container .chefs_box {
+        width: 47%;
+        margin-bottom: 15px;
+    }
+
+}
+
+
+@media(max-width:750px) {
+    .chefs .container .chefs_box {
+        width: 100%;
+        padding: 25px 0;
+    }
+}
+
+
+/* Gallery */
+
+/* MD & XL & XXL */
+@media(max-width:1000px) {
+    .gallery .container {
+        column-count: 2;
+    }
+}
+
+/* SM */
+@media(max-width:750px) {
+    .gallery .container .gallery_box img {
+        width: 100%;
+    }
+
+    .gallery .container {
+        column-count: 1;
+        width: 95%;
+    }
+}
+
+/* Contact */
+
+/* SM */
+@media(max-width:750px) {
+    .contact_boxs .contact_box {
+        width: 100%;
+    }
+}
+
+/* Form */
+
+/* MD & XL & XXL */
+@media(max-width:1000px) {
+    .contact .container form div {
+        flex-direction: column;
+    }
+}
+
+
+/* Footer */
+
+/*XL & XXL */
+@media(max-width:1100px) {
+    footer .container {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    footer .container .touch,
+    footer .container .logo {
+        width: 40%;
+        order: 1;
+    }
+
+    footer .container .touch {
+        order: 2;
+    }
+
+    footer .container .Subscribe {
+        order: 4;
+        width: 100%;
+    }
+}
+
+
+/* SM */
+@media(max-width:750px) {
+
+    footer .container .logo {
+        order: 1;
+        width: 100%;
+    }
+
+    footer .container .Subscribe {
+        order: 2;
+    }
+
+    footer .container .touch {
+        order: 3;
+        width: 100%;
+    }
+
+    footer .container {
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+    }
+
+    footer .container .Subscribe p {
+        width: 100%;
+    }
+
+    footer .container .Subscribe div {
+        flex-direction: column;
+    }
+
+    footer .container .Subscribe div input {
+        width: 100%;
+    }
+
+    footer .container .Subscribe div button {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+}
